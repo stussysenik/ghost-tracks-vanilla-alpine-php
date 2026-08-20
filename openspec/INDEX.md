@@ -1,0 +1,8 @@
+# OpenSpec Index: Ghost Tracks Roadmap
+
+| Spec | Title | Key Components | Highlights |
+| :--- | :--- | :--- | :--- |
+| **[OPENSPEC-001](OPENSPEC-001-elevation-profile.md)** | Elevation Profile & Grade Heatmap | `includes/elevation.php`, `api/elevation.php`, `assets/js/app.js`, `templates/app.php` | Queries Mapbox Terrain-RGB elevation • 3-point moving average smoothing • Calculates total gain (+Δz m), descent, and % incline • Interactive SVG elevation graph in drawer • Incline heatmap polyline on Mapbox (green → yellow → red) |
+| **[OPENSPEC-002](OPENSPEC-002-workout-planner-ui.md)** | Multi-Run Weekly Training Plan UI | `templates/app.php`, `assets/js/app.js`, `api/plan.php` | Plan mode in top switcher • Weekly schedule builder (1-7 runs with per-run shapes & paces) • Terrain elevation enrichment per run • Multi-route color-coded map rendering • Weekly volume totals & calendar export (.ics) |
+| **[OPENSPEC-003](OPENSPEC-003-live-run-navigator.md)** | Live GPS Turn-by-Turn Run Navigator | `assets/js/app.js`, `templates/app.php`, `assets/css/app.css` | Real-time GPS tracking via Geolocation API • Turn-by-turn waypoint cue progression within 20m • Cross-track error algorithm with >35m off-route alerts • Fullscreen run HUD (pace, distance, elapsed timer) • Live breadcrumb trail recording |
+| **[OPENSPEC-004](OPENSPEC-004-strava-garmin-export.md)** | Garmin TCX & Strava Route Sync | `api/export-tcx.php`, `api/strava-auth.php`, `assets/js/app.js` | Garmin TCX 2.0 XML generator with `<CoursePoint>` turn cues • Strava OAuth 2.0 direct route sync • One-click watch upload integration • Automatic waypoint cue progression • Cross-track error algorithm reuse |

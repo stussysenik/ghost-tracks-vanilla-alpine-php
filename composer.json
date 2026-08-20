@@ -1,0 +1,19 @@
+{
+    "name": "ghost-tracks/app",
+    "description": "Ghost Tracks — Discover hidden shapes in city streets. Run art.",
+    "type": "project",
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "files": [
+            "includes/bootstrap.php",
+            "includes/shapes.php"
+        ]
+    },
+    "scripts": {
+        "start": "php -S localhost:8080",
+        "dev": "php -S localhost:8080",
+        "test": "php tests/run_all.php"
+    }
+}
